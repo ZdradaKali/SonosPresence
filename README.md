@@ -50,7 +50,7 @@ On Windows, no SDK needed:
 powershell -ExecutionPolicy Bypass -File .\build.ps1
 ```
 
-This builds `bin\SonosPresence.exe` and `bin\Tests.exe`, then runs the tests. The code targets C# 5 so it compiles with the `csc.exe` shipped with .NET Framework. Each push is built by GitHub Actions, and a `v*` tag publishes a release with the `.exe`.
+This builds `bin\SonosPresence.exe` and `bin\Tests.exe`, then runs the tests. The code targets C# 5 so it compiles with the `csc.exe` shipped with .NET Framework. Each push is built and tested by GitHub Actions. Bumping the version in `src/App.cs` publishes a new release with the `.exe`.
 
 ## Limits
 
