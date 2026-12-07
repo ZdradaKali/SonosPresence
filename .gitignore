@@ -1,0 +1,8 @@
+bin/
+obj/
+*.exe
+*.pdb
+*.log
+settings.json
+cache/
+.vs/
